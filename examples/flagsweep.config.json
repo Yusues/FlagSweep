@@ -1,0 +1,8 @@
+{
+  "provider": "file",
+  "file": { "path": "examples/flags.json" },
+  "scan": {
+    "include": ["examples/src/**/*.{ts,js}"],
+    "ignore": []
+  }
+}

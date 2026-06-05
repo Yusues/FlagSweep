@@ -1,0 +1,10 @@
+{
+  "flags": [
+    { "key": "new-checkout-flow", "name": "New checkout flow" },
+    { "key": "dark-mode", "name": "Dark mode" },
+    { "key": "beta-search", "name": "Beta search" },
+    { "key": "checkout-v2-pricing", "name": "Checkout v2 pricing" },
+    { "key": "legacy-banner", "name": "Legacy promo banner", "createdAt": 1600000000000 },
+    { "key": "experimental-ai-assistant", "name": "AI assistant experiment", "createdAt": 1610000000000 }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "flagsweep",
+  "version": "0.1.0",
+  "description": "Find unused (dead) feature flags by scanning your code and comparing it against your flag provider.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "flagsweep": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "node --import tsx --test test/flagsweep.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "feature-flags",
+    "launchdarkly",
+    "dead-code",
+    "audit",
+    "cli",
+    "developer-tools"
+  ],
+  "dependencies": {
+    "fast-glob": "^3.3.2",
+    "picocolors": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
